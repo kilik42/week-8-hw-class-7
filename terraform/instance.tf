@@ -9,7 +9,7 @@ resource "google_compute_instance" "default" {
   machine_type = "n2-standard-2"
   zone         = "us-central1-a"
 
-  tags = ["vm_setup", "bar"]
+  tags = ["vmsetup", "bar"]
 
   boot_disk {
     initialize_params {

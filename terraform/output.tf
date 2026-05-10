@@ -3,6 +3,12 @@ output "instance_ip" {
   value = google_compute_instance.default.network_interface[0].access_config[0].nat_ip
 }
 
+# internal IP address
+output "instance_internal_ip" {
+    # Output the internal IP address of the instance
+  value = google_compute_instance.default.network_interface[0].network_ip
+}
+
 output "instance_name" {
     # Output the name of the instance
   value = google_compute_instance.default.name
